@@ -1,16 +1,37 @@
-# React + Vite
+# ✨ Skincare To-Do List
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Una aplicación web sencilla y elegante diseñada para gestionar tu rutina de cuidado de la piel diaria (AM/PM). Construida con **React 19** y **Vite**, enfocada en una arquitectura de componentes limpia y persistencia de datos.
 
-Currently, two official plugins are available:
+## 🚀 Características
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+* **Gestión de Rutina:** Agrega pasos personalizados a tu rutina (ej: "Limpiador", "Serum", "Protector Solar").
+* **Clasificación AM/PM:** Etiquetado visual automático para diferenciar rutinas de día (☀️) y de noche (🌙).
+* **Estado de Tareas:** Marca los pasos como completados (efecto tachado) o pendientes.
+* **Persistencia de Datos:** Utiliza `localStorage` para guardar tu rutina automáticamente. Si cierras el navegador, tus datos no se pierden.
+* **Diseño Responsive:** Interfaz "Aesthetic" y amigable para móviles y escritorio.
 
-## React Compiler
+## 🛠️ Tecnologías Utilizadas
 
-The React Compiler is currently not compatible with SWC. See [this issue](https://github.com/vitejs/vite-plugin-react/issues/428) for tracking the progress.
+* [React](https://react.dev/) (v19) - Librería de UI.
+* [Vite](https://vitejs.dev/) - Entorno de desarrollo ultrarrápido.
+* [CSS3](https://developer.mozilla.org/es/docs/Web/CSS) - Estilos personalizados y variables CSS.
+* **LocalStorage API** - Para almacenamiento en el navegador.
 
-## Expanding the ESLint configuration
+## 📂 Estructura del Proyecto
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+El proyecto sigue una arquitectura basada en componentes para facilitar la escalabilidad y el mantenimiento:
+
+```text
+todolistskincare/
+├── public/              # Archivos estáticos
+├── src/
+│   ├── components/      # Componentes reutilizables de la UI
+│   │   ├── Formulario.jsx  # Input y select para nuevos pasos
+│   │   └── ItemRutina.jsx  # Renderizado individual de cada tarea
+│   ├── styles/          # Archivos de estilo
+│   │   └── App.css         # Estilos globales y de componentes
+│   ├── App.jsx          # Lógica principal y gestión de estado (State)
+│   └── main.jsx         # Punto de entrada de React al DOM
+├── index.html           # Archivo HTML principal
+├── package.json         # Dependencias y scripts
+└── vite.config.js       # Configuración de Vite
